@@ -6,7 +6,7 @@
   ### Next-Generation Screen Recording & Pro NLE Studio for Windows & Mac
 
   [![Official Website](https://img.shields.io/badge/Official%20Website-Live%20Portal-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohammad-sheikh-shahinur-rahman.github.io/RECOVA-STUDIO-WIKI/)
-  [![Release](https://img.shields.io/badge/Release-v1.1.1-6366f1?style=for-the-badge&logo=github)](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases)
+  [![Release](https://img.shields.io/badge/Release-v1.2.2-6366f1?style=for-the-badge&logo=github)](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases)
   [![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-9pkq761db2ln-0078d4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9pkq761db2ln?hl=en-GB&gl=BD)
   [![Documentation](https://img.shields.io/badge/Docs%20Wiki-Online%20Guide-8b5cf6?style=for-the-badge&logo=gitbook&logoColor=white)](https://mohammad-sheikh-shahinur-rahman.github.io/RECOVA-STUDIO-WIKI/docs.html)
   [![License](https://img.shields.io/badge/License-Proprietary%20%2F%20Open%20Docs-10b981?style=for-the-badge)](LICENSE)
@@ -24,7 +24,7 @@
     &nbsp;•&nbsp;
     <a href="https://mohammad-sheikh-shahinur-rahman.github.io/RECOVA-STUDIO-WIKI/docs.html"><strong>📖 Read Documentation Wiki »</strong></a>
     &nbsp;•&nbsp;
-    <a href="https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/tag/v1.1.1"><strong>📦 Download Direct Executables »</strong></a>
+    <a href="https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/tag/v1.2.2"><strong>📦 Download Direct Executables »</strong></a>
   </p>
 
 </div>
@@ -43,19 +43,19 @@
 
 ---
 
-## ⚡ Official Download Links (v1.1.1)
+## ⚡ Official Download Links (v1.2.2)
 
 | Format | Channel / File | Size | Architecture | Direct Download |
 | :--- | :--- | :--- | :--- | :--- |
 | **Official Website** | Web Portal & Docs | Free Online | All Browsers | [🌐 **Visit Live Website**](https://mohammad-sheikh-shahinur-rahman.github.io/RECOVA-STUDIO-WIKI/) |
 | **Microsoft Store (Official)** | Store App (9pkq761db2ln) | Silent Auto-Update | Windows 10/11 x64 | [🛍️ **Get from Microsoft Store**](https://apps.microsoft.com/detail/9pkq761db2ln?hl=en-GB&gl=BD) |
-| **Windows MSIX (Manual)** | `Recova-Studio-v1.1.1.msix` | `~297 MB` | Windows 10/11 x64 | [📥 Download MSIX](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/download/v1.1.1/Recova-Studio-v1.1.1.msix) |
-| **Windows Setup Installer** | `Recova-Studio-Setup-v1.1.1-x64.exe` | `~220 MB` | Windows 10/11 x64 | [📥 Download Setup EXE](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/download/v1.1.1/Recova-Studio-Setup-v1.1.1-x64.exe) |
-| **Portable Executable** | `Recova-Studio-Portable-v1.1.0-x64.exe` | `~218 MB` | Standalone USB / Any PC | [📥 Download Portable EXE](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/download/v1.1.1/Recova-Studio-Portable-v1.1.0-x64.exe) |
-| **macOS Apple Silicon** | `Recova-Studio-arm64.dmg` | `~232 MB` | macOS 12+ (M1/M2/M3/M4) | [🍏 Download DMG (arm64)](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/download/v1.1.1/Recova-Studio-arm64.dmg) |
-| **macOS Intel** | `Recova-Studio-x64.dmg` | `~240 MB` | macOS 12+ (Intel Core) | [🍏 Download DMG (x64)](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/download/v1.1.1/Recova-Studio-x64.dmg) |
-| **Linux Standalone** | `Recova-Studio-linux-x64.AppImage` | `~247 MB` | Linux x86_64 | [🐧 Download AppImage](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/download/v1.1.1/Recova-Studio-linux-x64.AppImage) |
-| **Integrity Checksums** | `SHA256SUMS.txt` | `~1 KB` | All Builds | [📄 View Checksums](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/download/v1.1.1/SHA256SUMS.txt) |
+| **Windows MSIX (Manual)** | `Recova-Studio-v1.2.2.msix` | `~297 MB` | Windows 10/11 x64 | [📥 Download MSIX](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/download/v1.2.2/Recova-Studio-v1.2.2.msix) |
+| **Windows Setup Installer** | `Recova-Studio-Setup-v1.2.2-x64.exe` | `~222 MB` | Windows 10/11 x64 | [📥 Download Setup EXE](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/download/v1.2.2/Recova-Studio-Setup-v1.2.2-x64.exe) |
+| **Portable Executable** | `Recova-Studio-Portable-v1.2.2-x64.exe` | `~218 MB` | Standalone USB / Any PC | [📥 Download Portable EXE](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/download/v1.2.2/Recova-Studio-Portable-v1.2.2-x64.exe) |
+| **macOS Apple Silicon** | `Recova-Studio-arm64.dmg` | `~232 MB` | macOS 12+ (M1/M2/M3/M4) | [🍏 Download DMG (arm64)](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/download/v1.2.2/Recova-Studio-arm64.dmg) |
+| **macOS Intel** | `Recova-Studio-x64.dmg` | `~240 MB` | macOS 12+ (Intel Core) | [🍏 Download DMG (x64)](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/download/v1.2.2/Recova-Studio-x64.dmg) |
+| **Linux Standalone** | `Recova-Studio-linux-x64.AppImage` | `~247 MB` | Linux x86_64 | [🐧 Download AppImage](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/download/v1.2.2/Recova-Studio-linux-x64.AppImage) |
+| **Integrity Checksums** | `SHA256SUMS.txt` | `~1 KB` | All Builds | [📄 View Checksums](https://github.com/mohammad-sheikh-shahinur-rahman/RECOVA-STUDIO-WIKI/releases/download/v1.2.2/SHA256SUMS.txt) |
 
 ---
 
@@ -110,9 +110,9 @@
 cb3df86c05984a4f5fba4e934a1a3585b3685f03a9f7358188e0c573b2b80a5a  Recova-Studio-x64.dmg
 9ef5ddf1d9a734000102e51c73cd93c832c83c3066e884ae3d8384c92f4b7992  Recova-Studio-arm64.dmg
 f3e1b6acdf6c507dc765aae243fa65e99795aa094744c23473cde2afbd016044  Recova-Studio-linux-x64.AppImage
-470d68fcb2a1a6343e54391572d479ff02ee7940a267a3e5d66940110116cb1a  Recova-Studio-Setup-v1.1.1-x64.exe
-310e5ead1ad215d1d701fde1be8300c2b9a162f385a4de07b2a38385de39bb  Recova-Studio-v1.1.1.msix
-cefe084b44d8bfc153fa3c5a40099dcbeea2da3fd77996c81e53288dc416179c  Recova-Studio-Portable-v1.1.0-x64.exe
+9e5aeeff63962149073e878ded8fb92e6aa1cbd3e02d62dfa74957f957f37412  Recova-Studio-Setup-v1.2.2-x64.exe
+2f1a65a89f8736c7151592037a147c21b54ffcab6bcf0a42153202ec5c69fe9b  Recova-Studio-v1.2.2.msix
+4e588edfe5f8422d755cd467035f00699e46cc7a2703f97004926e8de2df1745  Recova-Studio-Portable-v1.2.2-x64.exe
 ```
 
 ---
